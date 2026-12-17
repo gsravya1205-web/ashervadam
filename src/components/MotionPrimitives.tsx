@@ -36,8 +36,8 @@ interface CurveProps {
 }
 
 /**
- * Signature flowing warm-taupe Bezier ribbon inspired directly by the reference video's
- * sweeping curved line-art overlays across light ivory & stone sections.
+ * Signature flowing warm-taupe Bezier ribbon with sweeping curved line-art overlays
+ * across light ivory & stone sections.
  */
 export const FlowingRibbonSvg: React.FC<CurveProps> = ({ className = '' }) => (
   <svg
@@ -77,7 +77,7 @@ export const FlowingRibbonSvg: React.FC<CurveProps> = ({ className = '' }) => (
 
 /**
  * Left-side organic taupe curve + crisp white contour line-art motif
- * directly adapting the reference video's Featured Services visual framing.
+ * framing the Featured Services section.
  */
 export const OrganicLeftArchSvg: React.FC<CurveProps> = ({ className = '' }) => (
   <svg

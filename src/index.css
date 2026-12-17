@@ -8,16 +8,46 @@
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
     background-color: #FAF8F5;
     color: #2E2C29;
+    overflow-x: hidden;
   }
 
   body {
     overflow-x: hidden;
   }
+
+  section[id],
+  div[id] {
+    scroll-margin-top: 5.25rem;
+  }
+
+  @media (pointer: fine) {
+    body {
+      cursor: url('/tooth-cursor.svg') 5 2, auto;
+    }
+
+    a,
+    button,
+    select,
+    [role='button'],
+    input[type='submit'],
+    input[type='button'],
+    input[type='date'] {
+      cursor: url('/tooth-cursor-pointer.svg') 5 2, pointer;
+    }
+
+    input[type='text'],
+    input[type='tel'],
+    input[type='email'],
+    textarea {
+      cursor: text;
+    }
+  }
 }
 
 @layer utilities {
   .font-editorial {
-    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.02em;
   }
 
   .text-balance {
