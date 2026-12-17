@@ -4,6 +4,7 @@ services:
       context: .
       dockerfile: Dockerfile
     container_name: aseervadam-dental-app
+    network_mode: bridge
     ports:
       - "8091:80"
     restart: unless-stopped
